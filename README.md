@@ -47,7 +47,7 @@ This project was developed as a submission for the Dicoding *Belajar Pengembanga
 
 The split is stratified by class (`random_state=42`).
 
-> The dataset is **not included** in this repository. Download `images.zip` and `labels.csv` from the DeepWeeds repository and place them in an `images/` folder (see [Getting Started](#getting-started)).
+> The dataset is **not included** in this repository. Download it from [Kaggle](https://www.kaggle.com/datasets/imsparsh/deepweeds) (or the [official DeepWeeds repository](https://github.com/AlexOlsen/DeepWeeds)) and place the files in an `images/` folder (see [Getting Started](#getting-started)).
 
 ---
 
@@ -162,13 +162,17 @@ pip install -r requirement.txt
 
 **3. Download the dataset**
 
-Download `images.zip` and `labels.csv` from the [DeepWeeds repository](https://github.com/AlexOlsen/DeepWeeds) and place them as:
+Download the dataset from [Kaggle: DeepWeeds](https://www.kaggle.com/datasets/imsparsh/deepweeds). The official source is the [DeepWeeds GitHub repository](https://github.com/AlexOlsen/DeepWeeds), which links to the images archive and `labels.csv`.
+
+The notebook expects the files to be placed as:
 
 ```text
 images/
 ├── images.zip
 └── labels.csv
 ```
+
+If your download contains already-extracted images, zip them into `images.zip` (or adjust `IMAGES_ZIP` / `EXTRACT_DIR` in the notebook's setup cell).
 
 **4. Run the notebook**
 
